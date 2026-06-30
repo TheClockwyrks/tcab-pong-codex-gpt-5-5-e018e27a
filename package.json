@@ -3,6 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "description": "Carom — a neon top-down paddle duel that runs entirely in the browser.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs .",
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs dist",
+    "proof": "node scripts/proof.mjs"
+  },
   "devDependencies": {
     "playwright": "1.61.0"
   }
